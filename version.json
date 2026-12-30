@@ -1,0 +1,6 @@
+{
+  "code": 70,
+  "name": "1.2.68",
+  "apk": "https://raw.githubusercontent.com/mz2032/yunshou-dist/main/PhoneCtl-1.2.68.apk",
+  "note": "任务包模式：电脑下发步骤，手机本地跑完回报；支持 script/app/waitpkg/sleep 指令。本仓只放安装包与版本信息，源码在私有仓 yunshou。"
+}
