@@ -1,6 +1,6 @@
 {
   "code": 73,
   "name": "1.2.71",
-  "apk": "https://raw.githubusercontent.com/mz2032/yunshou-dist/main/PhoneCtl-1.2.71.apk",
-  "note": "1.2.71 起升级走三通道（jsDelivr/fastly/raw），公网请求不绑 Wi-Fi，中控仅回落。"
+  "apk": "https://github.com/mz2032/yunshou-dist/releases/download/v1.2.71/PhoneCtl-1.2.71.apk",
+  "note": "1.2.71：检测走 jsDelivr/raw 两通道，下载走 Release 直链（自动跟跳转），公网不绑 Wi-Fi，中控仅回落。"
 }
